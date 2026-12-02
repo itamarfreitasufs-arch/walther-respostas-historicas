@@ -34,4 +34,4 @@ A tipologia operacional combina relações categóricas, hipotéticas e disjunti
 
 ## Autoria e citação
 
-© 2026 Itamar Freitas. Veja [CITATION.cff](CITATION.cff). **Licença de redistribuição pendente de decisão do autor** — conferir [LICENCA_PENDENTE.md](LICENCA_PENDENTE.md) antes de redistribuir ou adaptar.
+© 2026 Itamar Freitas. Veja [CITATION.cff](CITATION.cff). Distribuição sob CC BY 4.0: compartilhar e adaptar com atribuição e indicação de alterações; veja [LICENSE.md](LICENSE.md).
