@@ -87,4 +87,4 @@ Ver `references/fundamentacao.md`, `references/classificacao.md`, `examples/caso
 
 ## Distribuição e licença
 
-Autoria do protocolo: Itamar Freitas. Preparação e testes de mesa com assistência de IA; versão experimental. Conteúdo de pesquisas de terceiros não integra a distribuição. A licença de redistribuição permanece **pendente de decisão do autor**; não presumir licença da Jason nem da Perelman. A citação sugerida não implica DOI. Para descrever resultados de testes, distinguir verificações estruturais, casos sintéticos e avaliação independente ainda não realizada.
+Autoria do protocolo: Itamar Freitas. Preparação e testes de mesa com assistência de IA; versão experimental. Conteúdo de pesquisas de terceiros não integra a distribuição. Licença CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): identificar autoria e versão e indicar alterações ao adaptar. A citação sugerida não implica DOI. Para descrever resultados de testes, distinguir verificações estruturais, casos sintéticos e avaliação independente ainda não realizada.
