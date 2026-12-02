@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## Não publicado — 02-12-2026
+- `references/fundamentacao.md` passa a indicar, em cada referência, o estatuto do uso e o nível de acesso. Onde a distribuição não registrava o acesso, o campo fica "não declarado (preencher)".
+- Sem mudança de método e sem novos ensaios.
+
 ## 0.3.1 — 11-11-2026
 - Corrige o cabeçalho YAML do SKILL.md: a descrição continha `: ` sem aspas e a chave `version` estava fora de `metadata`, o que impedia a leitura por carregadores estritos.
 - Remove a referência a “esta conversa” e atualiza os avisos de licença, escritos antes da publicação.
