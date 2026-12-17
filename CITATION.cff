@@ -4,6 +4,9 @@ title: "Walther: Historical Research Answers | Respostas de pesquisa histórica"
 authors:
   - family-names: "Freitas"
     given-names: "Itamar"
+    affiliation: "Universidade Federal de Sergipe"
+    orcid: "https://orcid.org/0000-0002-0605-7214"
 version: "0.3.1"
 date-released: 2026-11-11
 type: software
+repository-code: "https://github.com/itamarfreitasufs-arch/walther-respostas-historicas"
